@@ -1,9 +1,9 @@
 export interface NormalizableUserCountData {
   count: string | number
-  history: string[][] | null
+  history: readonly (readonly string[])[] | null
 }
 
-function latestNonZeroHistoryCount(history: string[][]) {
+function latestNonZeroHistoryCount(history: readonly (readonly string[])[]) {
   for (const [, count] of [...history].reverse()) {
     if (Number(count) > 0) {
       return count

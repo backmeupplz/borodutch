@@ -6,7 +6,6 @@ import {
   ProjectSubtitle,
   ProjectTitle,
 } from 'components/Text'
-import { FC, useEffect } from 'react'
 import { appStore } from 'stores/AppStore'
 import {
   projectsData as baseProjectsData,
@@ -14,6 +13,7 @@ import {
   projectDetails,
 } from 'helpers/projectsData'
 import { classnames } from 'classnames/tailwind'
+import { useEffect } from 'react'
 import { useSnapshot } from 'valtio'
 import Button from 'components/Button'
 import Chart from 'components/Chart'
@@ -79,7 +79,7 @@ const images = import.meta.glob('../assets/projects/*.webp', {
 const imageUrl = (project: Project) =>
   images[`../assets/projects/${project.code}.webp`]?.default as string
 
-const ProjectComponent: FC<{ project: Project }> = ({ project }) => {
+function ProjectComponent({ project }: { project: Project }) {
   const opened = useSnapshot(appStore).opened[project.code]
   const { failed, loaded } = useSnapshot(projectDetails)
   const { projectsData } = useSnapshot(baseProjectsData)

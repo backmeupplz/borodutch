@@ -8,7 +8,7 @@ export interface CountAggregation {
   count: number
 }
 
-export type CloudflareData = number[]
+export type CloudflareData = readonly number[]
 
 export type ProjectCount = {
   veydrift?: number
@@ -68,7 +68,7 @@ export interface JevAntispamStats {
   combinedCommunityAudience: number
   successfulDeletionCount: number
   processedMessageCount?: number
-  history?: JevAntispamHistoryPoint[]
+  history?: readonly JevAntispamHistoryPoint[]
 }
 
 export interface JevAntispamHistoryPoint {
@@ -108,46 +108,46 @@ export interface ProjectsData {
       battles: number
       alliances: number
     }
-    daily?: VeydriftDay[]
+    daily?: readonly VeydriftDay[]
   }
   jevAntispam?: JevAntispamStats
   shieldy?: {
-    chatDaily: CountAggregation[]
+    chatDaily: readonly CountAggregation[]
     chatCount: number
     userCount: number
   }
   deletenudesbot?: {
-    chatDaily: CountAggregation[]
+    chatDaily: readonly CountAggregation[]
     chatCount: number
   }
   tlgcoin?: {
-    userDaily: CountAggregation[]
+    userDaily: readonly CountAggregation[]
     userCount: number
     coinsCount: number
   }
   banofbot?: {
-    userDaily: CountAggregation[]
+    userDaily: readonly CountAggregation[]
     userCount: number
-    chatDaily: CountAggregation[]
+    chatDaily: readonly CountAggregation[]
     chatCount: number
-    requestDaily: CountAggregation[]
+    requestDaily: readonly CountAggregation[]
     requestCount: number
   }
   randym?: {
-    raffleDaily: CountAggregation[]
+    raffleDaily: readonly CountAggregation[]
     raffleCount: number
-    chatDaily: CountAggregation[]
+    chatDaily: readonly CountAggregation[]
     chatCount: number
   }
   temply?: {
-    userDaily: CountAggregation[]
+    userDaily: readonly CountAggregation[]
     userCount: number
     templatesCount: number
   }
   arbeitbot?: {
-    jobDaily: CountAggregation[]
+    jobDaily: readonly CountAggregation[]
     jobCount: number
-    userDaily: CountAggregation[]
+    userDaily: readonly CountAggregation[]
     userCount: number
     website: CloudflareData
   }
@@ -156,10 +156,10 @@ export interface ProjectsData {
       responseTime: { [timestamp: number]: number }
       chatCount: number
       voiceCount: number
-      hourlyStats: CountAggregation[]
+      hourlyStats: readonly CountAggregation[]
       duration: number
-      chatDailyStats: CountAggregation[]
-      messageStats: {
+      chatDailyStats: readonly CountAggregation[]
+      messageStats: readonly {
         date: string
         count: number
       }[]
@@ -177,27 +177,27 @@ export interface ProjectsData {
   goldenBorodutch?: { subCount: number }
   todorant?: {
     db: {
-      userDaily: CountAggregation[]
+      userDaily: readonly CountAggregation[]
       userCount: number
-      todoDaily: CountAggregation[]
+      todoDaily: readonly CountAggregation[]
       todoCount: number
     }
     cloudflare: CloudflareData
   }
   checkMyTextBot?: {
-    userDaily: CountAggregation[]
+    userDaily: readonly CountAggregation[]
     userCount: number
   }
   videoDownloadBot?: {
-    userDaily: CountAggregation[]
+    userDaily: readonly CountAggregation[]
     userCount: number
-    chatDaily: CountAggregation[]
+    chatDaily: readonly CountAggregation[]
     chatCount: number
   }
   mt?: {
-    userDaily: CountAggregation[]
+    userDaily: readonly CountAggregation[]
     userCount: number
-    orderDaily: CountAggregation[]
+    orderDaily: readonly CountAggregation[]
     orderCount: number
   }
   userCountSeparate?: ProjectCount
