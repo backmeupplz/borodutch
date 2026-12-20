@@ -12,61 +12,24 @@ import jevAntispamDescription from 'helpers/jevAntispamDescription'
 
 const projects: Project[] = [
   {
-    title: 'Veydrift',
-    code: 'veydrift',
-    link: 'https://veydrift.com',
+    title: 'Plaintext',
+    code: 'plaintext',
+    link: 'https://getplaintext.org',
     image: 'wide',
-    description: ({ veydrift }) => [
-      'Onchain multiplayer space strategy game on Base, built around competing for planets and navigating a shared universe.',
-      hasPositiveNumbers(
-        veydrift?.summary?.players,
-        veydrift?.summary?.transactions,
-        veydrift?.summary?.fleetMissions,
-        veydrift?.summary?.battles
-      ) &&
-        `${formatNumber(
-          veydrift?.summary?.players
-        )} commanders have sent ${formatNumber(
-          veydrift?.summary?.transactions
-        )} onchain transactions, flown ${formatNumber(
-          veydrift?.summary?.fleetMissions
-        )} fleet missions and fought ${formatNumber(
-          veydrift?.summary?.battles
-        )} battles.`,
-      "Live numbers on [stats.veydrift.com](https://stats.veydrift.com). It's [open source](https://github.com/Borodutch/veydrift).",
+    description: () => [
+      'Open-source, post-quantum password manager where the server only ever sees ciphertext, with apps for iPhone, iPad, Mac, Android and the web. You can run your own server for free or use Plaintext Cloud for $3.49 a year.',
+      "It's [open source](https://github.com/backmeupplz/plaintext).",
     ],
-    charts: ({ veydrift }) => {
-      const daily = veydrift?.daily
-      const total = veydrift?.summary
-      return daily?.length && total
-        ? [
-            {
-              title: 'Total onchain transactions',
-              data: runningTotalSeries(
-                daily,
-                'transactions',
-                total.transactions
-              ),
-            },
-            {
-              title: 'Total onchain events',
-              data: runningTotalSeries(daily, 'events', total.events),
-            },
-            {
-              title: 'Total fleet missions',
-              data: runningTotalSeries(
-                daily,
-                'fleetMissions',
-                total.fleetMissions
-              ),
-            },
-            {
-              title: 'Total battles',
-              data: runningTotalSeries(daily, 'battles', total.battles),
-            },
-          ]
-        : []
-    },
+  },
+  {
+    title: 'Raincity Transit',
+    code: 'raincity',
+    link: 'https://raincitytransit.com',
+    image: 'wide',
+    description: () => [
+      'Free transit app for Metro Vancouver that shows when the next bus, SkyTrain, SeaBus or West Coast Express leaves from the stops around you, with live bus arrival times. It works on the web, iPhone and Android, with no sign-up.',
+      "It's [open source](https://github.com/backmeupplz/raincity).",
+    ],
   },
   {
     title: 'Tugport',
@@ -461,6 +424,63 @@ const projects: Project[] = [
             },
           ]
         : [],
+  },
+  {
+    title: 'Veydrift',
+    code: 'veydrift',
+    link: 'https://veydrift.com',
+    image: 'wide',
+    description: ({ veydrift }) => [
+      'Onchain multiplayer space strategy game on Base, built around competing for planets and navigating a shared universe.',
+      hasPositiveNumbers(
+        veydrift?.summary?.players,
+        veydrift?.summary?.transactions,
+        veydrift?.summary?.fleetMissions,
+        veydrift?.summary?.battles
+      ) &&
+        `${formatNumber(
+          veydrift?.summary?.players
+        )} commanders have sent ${formatNumber(
+          veydrift?.summary?.transactions
+        )} onchain transactions, flown ${formatNumber(
+          veydrift?.summary?.fleetMissions
+        )} fleet missions and fought ${formatNumber(
+          veydrift?.summary?.battles
+        )} battles.`,
+      "Live numbers on [stats.veydrift.com](https://stats.veydrift.com). It's [open source](https://github.com/Borodutch/veydrift).",
+    ],
+    charts: ({ veydrift }) => {
+      const daily = veydrift?.daily
+      const total = veydrift?.summary
+      return daily?.length && total
+        ? [
+            {
+              title: 'Total onchain transactions',
+              data: runningTotalSeries(
+                daily,
+                'transactions',
+                total.transactions
+              ),
+            },
+            {
+              title: 'Total onchain events',
+              data: runningTotalSeries(daily, 'events', total.events),
+            },
+            {
+              title: 'Total fleet missions',
+              data: runningTotalSeries(
+                daily,
+                'fleetMissions',
+                total.fleetMissions
+              ),
+            },
+            {
+              title: 'Total battles',
+              data: runningTotalSeries(daily, 'battles', total.battles),
+            },
+          ]
+        : []
+    },
   },
 ]
 

@@ -2,6 +2,8 @@ import type { ProjectCount, ProjectsData } from 'helpers/projectsData'
 
 type ProjectCode =
   | keyof ProjectCount
+  | 'plaintext'
+  | 'raincity'
   | 'tugport'
   | 'plainwallet'
   | 'plain'

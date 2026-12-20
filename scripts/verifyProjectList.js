@@ -48,7 +48,8 @@ assert.deepStrictEqual(
     (project) => [project.title, project.code, project.link]
   ),
   [
-    ['Veydrift', 'veydrift', 'https://veydrift.com'],
+    ['Plaintext', 'plaintext', 'https://getplaintext.org'],
+    ['Raincity Transit', 'raincity', 'https://raincitytransit.com'],
     ['Tugport', 'tugport', 'https://tugport.com'],
     ['Plain Wallet', 'plainwallet', 'https://plainwallet.app'],
     ['plain', 'plain', 'https://getplain.org'],
@@ -72,6 +73,7 @@ assert.deepStrictEqual(
     ['Shieldy', 'shieldy', 'https://t.me/shieldy_bot'],
     ['Borodutch.com', 'borodutch', 'https://borodutch.com'],
     ['Temply', 'temply', 'https://t.me/temply_bot'],
+    ['Veydrift', 'veydrift', 'https://veydrift.com'],
   ]
 )
 for (const project of projects.filter((project) => project.image)) {
