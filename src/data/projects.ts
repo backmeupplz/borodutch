@@ -171,6 +171,46 @@ const projects: Project[] = [
     ],
   },
   {
+    title: 'Hide AI Replies',
+    code: 'hideaireplies',
+    link: 'https://hideaireplies.borodutch.com',
+    image: 'wide',
+    description: () => [
+      'A free Chrome and Firefox extension that hides posts, replies, reposts and likes from AI reply bots on X, using the public blockedforaireply.levels.io list.',
+      "It's [open source](https://github.com/backmeupplz/hideaireplies).",
+    ],
+  },
+  {
+    title: 'Lanternlog',
+    code: 'lanternlog',
+    link: 'https://lanternlog.com',
+    image: 'wide',
+    description: () => [
+      'One small server that hosts many blogs on their own domains and makes every post easy for search engines and AI assistants to find and cite.',
+      "It's [open source](https://github.com/backmeupplz/lanternlog).",
+    ],
+  },
+  {
+    title: 'Project Horae',
+    code: 'horae',
+    link: 'https://projecthorae.com',
+    image: 'wide',
+    description: () => [
+      'A thinner, band-shaped, open-source e-paper watch that I am building in public as a miniaturized successor to Watchy, with every step in the build log.',
+      "It's [open source](https://github.com/backmeupplz/project-horae).",
+    ],
+  },
+  {
+    title: "We Don't Live a Thousand Years",
+    code: 'life',
+    link: 'https://life.borodutch.com',
+    image: 'wide',
+    description: () => [
+      '305 short, actionable ideas from the book I wrote with Juliya Carlucci, with the 517 sources behind them one tap away.',
+      "It's [open source](https://github.com/backmeupplz/life-borodutch).",
+    ],
+  },
+  {
     title: 'Jev Antispam',
     code: 'jevAntispam',
     link: 'https://t.me/jev_antispam_bot',

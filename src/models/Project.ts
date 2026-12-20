@@ -18,6 +18,10 @@ type ProjectCode =
   | 'homestill'
   | 'plainapk'
   | 'plainscreener'
+  | 'hideaireplies'
+  | 'lanternlog'
+  | 'horae'
+  | 'life'
 
 export interface ChartSeries {
   labels: string[]
