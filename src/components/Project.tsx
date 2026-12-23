@@ -114,11 +114,7 @@ function ProjectComponent({ project }: { project: Project }) {
                 />
               )}
               <div>
-                <a
-                  href={project.link}
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
+                <a href={project.link} rel="noopener" target="_blank">
                   <ProjectTitle>{project.title}</ProjectTitle>
                 </a>
                 {projectStat && (
@@ -150,7 +146,7 @@ function ProjectComponent({ project }: { project: Project }) {
           <a
             className={previewLink}
             href={project.link}
-            rel="noopener noreferrer"
+            rel="noopener"
             target="_blank"
           >
             <img
