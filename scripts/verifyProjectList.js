@@ -71,6 +71,7 @@ assert.deepStrictEqual(
       'life',
       'https://life.borodutch.com',
     ],
+    ['Yawn', 'yawn', 'https://useyawn.com'],
     ['Jev Antispam', 'jevAntispam', 'https://t.me/jev_antispam_bot'],
     ['Voicy', 'voicy', 'https://t.me/voicybot'],
     ['MyGround', 'myground', 'https://myground.online'],

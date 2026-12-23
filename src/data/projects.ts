@@ -211,6 +211,16 @@ const projects: Project[] = [
     ],
   },
   {
+    title: 'Yawn',
+    code: 'yawn',
+    link: 'https://useyawn.com',
+    image: 'wide',
+    description: () => [
+      'Guided NSDR, meditation and self-hypnosis for the web, iPhone and Android, with one control: pull the sheet up to rest longer. There is also a timer with no voice at all, and no account or analytics.',
+      "It's [open source](https://github.com/backmeupplz/yawn).",
+    ],
+  },
+  {
     title: 'Jev Antispam',
     code: 'jevAntispam',
     link: 'https://t.me/jev_antispam_bot',

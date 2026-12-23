@@ -22,6 +22,7 @@ type ProjectCode =
   | 'lanternlog'
   | 'horae'
   | 'life'
+  | 'yawn'
 
 export interface ChartSeries {
   labels: string[]
